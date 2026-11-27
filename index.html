@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Chat IA</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="chat">
+
+        <header class="cabecalho">
+            <div class="avatar">AI</div>
+
+            <div>
+                <h1>Mini Chat IA</h1>
+                <p><span class="online"></span> Inteligência artificial online</p>
+            </div>
+        </header>
+
+        <section id="mensagens" aria-live="polite">
+
+            <div class="mensagem bot">
+                <div class="nome">Assistente IA</div>
+                <p>Olá! Sou seu assistente virtual. Como posso ajudar?</p>
+            </div>
+
+        </section>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="texto"
+                placeholder="Pergunte alguma coisa..."
+                autocomplete="off"
+                maxlength="2000"
+                required
+            >
+
+            <button type="submit" id="enviar">
+                ➤
+            </button>
+
+        </form>
+
+        <footer>
+            Desenvolvido com HTML, CSS, JavaScript e IA
+        </footer>
+
+    </main>
+
+</body>
+</html>
